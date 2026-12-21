@@ -1,0 +1,38 @@
+% AssadNet | Author: Assad
+% Requires graphicx. Keep the PNG files alongside the main LaTeX document.
+\section{Results and Discussion}
+The final experimental run comprised 15 valid trials, five for each routing mode. The primary Nablus--ISP Alpha link was disabled, and HTTP service recovery was observed from the Nablus client toward the Ramallah service. Basic Static recovered in none of its five trials within the approximately 15-second observation window, whereas Floating Static and BGP recovered in all five trials each.
+
+\begin{table}[htbp]
+\centering
+\caption{HTTP service recovery results (five trials per mode).}
+\label{tab:assadnet-results}
+\begin{tabular}{lrrr}
+\hline
+Mode & Recovered & Median (ms) & Baseline (ms)\\
+\hline
+Basic Static & 0/5 & N/A & 11.38\\
+Floating Static & 5/5 & 288 & 11.40\\
+BGP & 5/5 & 285 & 11.21\\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\columnwidth]{recovery_success.png}
+\caption{Observed recovery success rates under primary-link failure.}
+\label{fig:recovery-success}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\columnwidth]{recovery_trials.png}
+\caption{Observed recovery times for Floating Static and BGP.}
+\label{fig:recovery-trials}
+\end{figure}
+
+The observed recovery times ranged from 283 to 289 ms for Floating Static and from 280 to 292 ms for BGP. The difference between their medians was only 3 ms; these five-trial samples do not establish that BGP converges faster. Both redundant routing designs restored the HTTP service by the first recorded post-failure probe. Basic Static produced 153 failed HTTP probes out of 153 during its failure observation windows. These counts are application-layer probe outcomes, not packet loss or long-term availability measurements. All 15 trials reported successful link restoration.
+
+\subsection{Measurement Limitations}
+The recovery timer starts after the two link-down commands complete and includes probing and Docker execution overhead. It therefore measures observed HTTP recovery, not exact BGP control-plane convergence or complete outage duration. A preliminary run with three baseline connection refusals was excluded; a subsequent one-trial-per-mode pilot was also kept separate from the final dataset. Results describe the specific single-link failure scenario in the FRRouting container lab, not the performance of production ISPs. Integration of vrnetlab remains unverified.

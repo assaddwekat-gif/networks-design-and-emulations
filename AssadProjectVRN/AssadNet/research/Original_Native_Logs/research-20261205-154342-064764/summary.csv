@@ -1,0 +1,4 @@
+mode,attempts,valid_trials,recovered,not_observed,invalid_trials,median_recovery_ms_recovered_only,median_baseline_http_ms_valid_only
+static,1,1,0,1,0,,12.66
+floating,1,1,1,0,0,293.0,10.86
+bgp,1,1,1,0,0,286.0,15.5

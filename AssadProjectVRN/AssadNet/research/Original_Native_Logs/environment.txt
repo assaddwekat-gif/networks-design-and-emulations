@@ -1,0 +1,59 @@
+ASSADNET RESEARCH ENVIRONMENT
+Designed & Developed by Assad
+Sat Dec  5 03:52:26 PM UTC 2026
+===== OPERATING SYSTEM =====
+Distributor ID:	Ubuntu
+Description:	Ubuntu 26.04.1 LTS
+Release:	26.04
+Codename:	resolute
+===== CPU =====
+4
+===== MEMORY =====
+               total        used        free      shared  buff/cache   available
+Mem:           9.9Gi       1.3Gi       6.7Gi       3.7Mi       2.1Gi       8.5Gi
+Swap:          3.8Gi          0B       3.8Gi
+===== DOCKER =====
+Docker version 29.1.3, build 29.1.3-0ubuntu4.1
+===== CONTAINERLAB =====
+
+ ⣴⡾⠛⠛⠖ ⢠⣶⠟⠛⢷⣦ ⢸⣿⣧  ⣿ ⠘⠛⢻⡟⠛⠛  ⣾⣿⡀  ⣿⡇ ⣿⣿⡄ ⢸⡇ ⣿⡟⠛⠛⠃⢸⣿⠛⠛⣷⡄ [38;2;0;201;255m⣿⡇[0m      [38;2;0;201;255m⣿⡇[0m    
+⢸⣿     ⣿⡇   ⣿⡇⢸⣿⠹⣧⡀⣿   ⢸⡇   ⣸⡏⢹⣧  ⣿⡇ ⣿⡏⢿⣄⢸⡇ ⣿⣧⣤⣤ ⢸⣿⣀⣀⣾⠇ [38;2;0;201;255m⣿⡇⠐⠟⠛⢿⡆[0m [38;2;0;201;255m⣿⡷⠛⢿⣆[0m 
+⠘⣿⣄  ⡀ ⢻⣧⡀ ⣠⣿⠃⢸⣿ ⠘⣷⣿   ⢸⡇  ⢠⣿⠷⠶⢿⡆ ⣿⡇ ⣿⡇ ⢻⣾⡇ ⣿⡇   ⢸⣿⠉⢻⣧⡀ [38;2;0;201;255m⣿⡇⢰⡟⠛⣻⡇[0m [38;2;0;201;255m⣿⡇[0m [38;2;0;201;255m⣸⡿[0m 
+ ⠈⠙⠛⠛⠉  ⠉⠛⠛⠋⠁ ⠘⠛  ⠈⠛   ⠘⠃  ⠚⠃  ⠘⠛ ⠛⠃ ⠛⠃  ⠙⠃ ⠛⠛⠛⠛⠃⠘⠛  ⠙⠓ [38;2;0;201;255m⠛⠃⠈⠛⠛⠙⠃[0m [38;2;0;201;255m⠛⠛⠛⠛⠁[0m 
+
+    version: 0.83.0
+     commit: fb20edd45
+       date: 2026-11-07T10:37:39Z
+     source: https://github.com/srl-labs/containerlab
+ rel. notes: https://containerlab.dev/rn/0.83/
+===== FRROUTING =====
+FRRouting 10.7.1_git (nablus) on Linux(7.0.0-44-generic).
+Copyright 1996-2005 Kunihiro Ishiguro, et al.
+configured with:
+    '--prefix=/usr' '--sysconfdir=/etc' '--localstatedir=/var' '--sbindir=/usr/lib/frr' '--libdir=/usr/lib' '--enable-rpki' '--enable-vtysh' '--enable-multipath=64' '--enable-vty-group=frrvty' '--enable-user=frr' '--enable-group=frr' '--enable-pcre2posix' '--enable-scripting' 'CC=cc' 'CXX=c++'
+===== RESOURCE USAGE =====
+CONTAINER ID   NAME                                 CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O     PIDS
+0e6015f5f3bb   assadnet-v3-bgp-jenin-client         0.00%     3.449MiB / 64MiB      5.39%     17.9kB / 1.07kB   0B / 0B       1
+0695c7a80a99   assadnet-v3-bgp-nablus-client        0.00%     4.254MiB / 64MiB      6.65%     14.1kB / 1.07kB   0B / 0B       1
+fb9c4b22a6e7   assadnet-v3-bgp-portal               0.01%     11.47MiB / 64MiB      17.92%    18.2kB / 1.07kB   0B / 0B       1
+528348b53289   assadnet-v3-floating-jenin-client    0.00%     3.453MiB / 64MiB      5.40%     2.07kB / 1.07kB   0B / 0B       1
+56de51a7b776   assadnet-v3-floating-nablus-client   0.00%     4.176MiB / 64MiB      6.52%     6.22kB / 1.07kB   0B / 0B       1
+8c22d3b19583   assadnet-v3-floating-portal          0.01%     11.47MiB / 64MiB      17.93%    5.38kB / 1.07kB   0B / 0B       1
+1827aac9ac85   assadnet-v3-static-jenin-client      0.00%     3.449MiB / 64MiB      5.39%     11.5kB / 1.07kB   0B / 0B       1
+a98d7121b63a   assadnet-v3-static-nablus-client     0.00%     9.531MiB / 64MiB      14.89%    11.7kB / 1.07kB   0B / 0B       1
+35fa60c6ea14   assadnet-v3-static-portal            0.02%     11.46MiB / 64MiB      17.91%    8.06kB / 1.07kB   0B / 0B       1
+ed39ab27b149   clab-assadnet-floating-jenin         0.01%     15.98MiB / 9.891GiB   0.16%     2.07kB / 1.07kB   0B / 16.5MB   10
+b049b4507b94   clab-assadnet-floating-ramallah      0.03%     15.99MiB / 9.891GiB   0.16%     5.38kB / 1.07kB   0B / 16.5MB   10
+c451bf09f462   clab-assadnet-floating-nablus        0.03%     15.99MiB / 9.891GiB   0.16%     6.22kB / 1.07kB   0B / 16.5MB   10
+bd4fe6c9be72   clab-assadnet-floating-isp-alpha     0.04%     16.28MiB / 9.891GiB   0.16%     5.94kB / 1.07kB   0B / 16.5MB   10
+b01c29efd234   clab-assadnet-floating-isp-beta      0.03%     16.01MiB / 9.891GiB   0.16%     5.66kB / 1.07kB   0B / 16.5MB   10
+c5495f09ff58   clab-assadnet-static-ramallah        0.03%     15.96MiB / 9.891GiB   0.16%     8.06kB / 1.07kB   0B / 16.5MB   10
+41e0c5ffc327   clab-assadnet-static-isp-alpha       0.04%     16.25MiB / 9.891GiB   0.16%     10.9kB / 1.07kB   0B / 16.5MB   10
+b836f4f02ca2   clab-assadnet-static-nablus          0.06%     16.24MiB / 9.891GiB   0.16%     11.7kB / 1.07kB   0B / 16.5MB   10
+50386e9f0b98   clab-assadnet-static-jenin           0.05%     16.21MiB / 9.891GiB   0.16%     11.5kB / 1.07kB   0B / 16.5MB   10
+723320a4a617   clab-assadnet-static-isp-beta        0.06%     16.52MiB / 9.891GiB   0.16%     11.2kB / 1.07kB   0B / 16.5MB   10
+f9f6bbd1ede3   clab-assadnet-bgp-nablus             0.91%     25.2MiB / 9.891GiB    0.25%     14.1kB / 1.07kB   0B / 16.6MB   17
+0c94eef973da   clab-assadnet-bgp-jenin              0.78%     25.05MiB / 9.891GiB   0.25%     17.9kB / 1.07kB   0B / 16.5MB   17
+f59be0c1a643   clab-assadnet-bgp-isp-beta           0.83%     24.84MiB / 9.891GiB   0.25%     18.5kB / 1.07kB   0B / 16.5MB   17
+10bc78c4d5d3   clab-assadnet-bgp-ramallah           0.89%     24.92MiB / 9.891GiB   0.25%     18.2kB / 1.07kB   0B / 16.5MB   17
+dac2a4397df9   clab-assadnet-bgp-isp-alpha          0.03%     25.07MiB / 9.891GiB   0.25%     18.9kB / 1.07kB   0B / 16.6MB   17

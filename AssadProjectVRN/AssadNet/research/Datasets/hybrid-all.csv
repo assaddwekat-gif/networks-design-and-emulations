@@ -1,0 +1,9 @@
+utc,mode,source,outcome,recovery_observed_ms,observation_ms,probes,failed_probes,baseline_http_ms,recovered_http_ms,restore_ok
+2026-12-05T16:34:55.200967+00:00,hybrid,nablus,not_observed_within_window,,15836,10,10,24.4,,True
+2026-12-05T16:35:36.592785+00:00,hybrid,nablus,not_observed_within_window,,15279,10,10,13.84,,True
+2026-12-05T16:42:06.854197+00:00,hybrid,nablus,recovered,3422,3457,3,2,12.56,12.97,True
+2026-12-05T16:46:59.513362+00:00,hybrid,nablus,recovered,3385,3425,3,2,12.7,14.37,True
+2026-12-05T16:47:50.443898+00:00,hybrid,nablus,recovered,3373,3407,3,2,21.5,12.51,True
+2026-12-05T16:48:32.724478+00:00,hybrid,nablus,recovered,3364,3396,3,2,23.46,12.33,True
+2026-12-05T16:48:59.298982+00:00,hybrid,nablus,recovered,3367,3410,3,2,23.11,15.11,True
+2026-12-05T16:49:36.538134+00:00,hybrid,nablus,recovered,3364,3397,3,2,13.26,13.28,True

@@ -1,0 +1,69 @@
+name: assadnet-bgp
+topology:
+  groups:
+    routers:
+      kind: frr
+      image: quay.io/frrouting/frr:containerlab-10.7.1
+      daemons: [bgpd]
+  nodes:
+    isp-alpha:
+      group: routers
+      startup-config: ../configs/bgp/isp-alpha.conf
+      exec:
+        - ip addr replace 10.255.0.1/32 dev lo
+        - ip link set eth1 up
+        - ip addr replace 10.0.1.1/30 dev eth1
+        - ip link set eth2 up
+        - ip addr replace 10.0.2.1/30 dev eth2
+        - ip link set eth3 up
+        - ip addr replace 10.0.3.1/30 dev eth3
+        - ip link set eth4 up
+        - ip addr replace 10.0.7.1/30 dev eth4
+    isp-beta:
+      group: routers
+      startup-config: ../configs/bgp/isp-beta.conf
+      exec:
+        - ip addr replace 10.255.0.2/32 dev lo
+        - ip link set eth1 up
+        - ip addr replace 10.0.4.1/30 dev eth1
+        - ip link set eth2 up
+        - ip addr replace 10.0.5.1/30 dev eth2
+        - ip link set eth3 up
+        - ip addr replace 10.0.6.1/30 dev eth3
+        - ip link set eth4 up
+        - ip addr replace 10.0.7.2/30 dev eth4
+    nablus:
+      group: routers
+      startup-config: ../configs/bgp/nablus.conf
+      exec:
+        - ip addr replace 10.255.1.1/32 dev lo
+        - ip link set eth1 up
+        - ip addr replace 10.0.1.2/30 dev eth1
+        - ip link set eth2 up
+        - ip addr replace 10.0.4.2/30 dev eth2
+    ramallah:
+      group: routers
+      startup-config: ../configs/bgp/ramallah.conf
+      exec:
+        - ip addr replace 10.255.2.1/32 dev lo
+        - ip link set eth1 up
+        - ip addr replace 10.0.2.2/30 dev eth1
+        - ip link set eth2 up
+        - ip addr replace 10.0.5.2/30 dev eth2
+    jenin:
+      group: routers
+      startup-config: ../configs/bgp/jenin.conf
+      exec:
+        - ip addr replace 10.255.3.1/32 dev lo
+        - ip link set eth1 up
+        - ip addr replace 10.0.3.2/30 dev eth1
+        - ip link set eth2 up
+        - ip addr replace 10.0.6.2/30 dev eth2
+  links:
+    - endpoints: ["isp-alpha:eth1", "nablus:eth1"]
+    - endpoints: ["isp-alpha:eth2", "ramallah:eth1"]
+    - endpoints: ["isp-alpha:eth3", "jenin:eth1"]
+    - endpoints: ["isp-beta:eth1", "nablus:eth2"]
+    - endpoints: ["isp-beta:eth2", "ramallah:eth2"]
+    - endpoints: ["isp-beta:eth3", "jenin:eth2"]
+    - endpoints: ["isp-alpha:eth4", "isp-beta:eth4"]

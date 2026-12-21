@@ -1,0 +1,4 @@
+mode,trial,utc,source,outcome,recovery_observed_ms,observation_ms,probes,failed_probes,baseline_http_ms,recovered_http_ms,restore_ok,note
+static,1,2026-12-05T15:43:30.024923+00:00,nablus,baseline_http_failed,,,,,,,,[Errno 111] Connection refused
+floating,1,2026-12-05T15:43:31.869735+00:00,nablus,baseline_http_failed,,,,,,,,[Errno 111] Connection refused
+bgp,1,2026-12-05T15:43:33.782016+00:00,nablus,baseline_http_failed,,,,,,,,[Errno 111] Connection refused

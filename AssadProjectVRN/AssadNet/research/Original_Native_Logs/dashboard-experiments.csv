@@ -1,0 +1,3 @@
+utc,mode,outcome,recovery_observed_ms,observation_ms,probes,failed_probes,restore_ok
+2026-12-05T14:59:06.031194+00:00,bgp,recovered,36,36,1,0,True
+2026-12-05T15:13:28.610827+00:00,floating,recovered,40,40,1,0,True

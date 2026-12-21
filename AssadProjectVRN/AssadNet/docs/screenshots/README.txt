@@ -1,0 +1,1 @@
+Original screenshots from the project conversation. Hybrid folder: dashboard, BGP peers, connectivity, RouterOS/QEMU status, HTTP success and pre-tuning failure. Native_and_Terminal: earlier native modes, link failure and startup. Filenames retain capture timestamps. No new results have been fabricated.
